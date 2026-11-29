@@ -71,14 +71,14 @@ int main(void) {
 
         int pick, bet;
         printf("Pick horse (1-5, 0 to quit): ");
-        if (scanf("%d", &pick) != 1 || pick == 0) break;
+        if (scanf_s("%d", &pick) != 1 || pick == 0) break;
         if (pick < 1 || pick > COUNT) {
             printf("Please choose 1-5.\n");
             continue;
         }
 
         printf("Bet (100-%d G): ", money);
-        if (scanf("%d", &bet) != 1) break;
+        if (scanf_s("%d", &bet) != 1) break;
         if (bet < 100 || bet > money) {
             printf("Invalid bet.\n");
             continue;
